@@ -92,3 +92,18 @@ This plugin includes [Cloudflare's remote MCP servers](https://developers.cloudf
 - [Cloudflare MCP Guide](https://developers.cloudflare.com/agents/model-context-protocol/)
 - [Agents SDK Repository](https://github.com/cloudflare/agents)
 - [Agents Starter Template](https://github.com/cloudflare/agents-starter)
+
+
+## Support This Project 💜
+
+If skills helps you or your company, please consider supporting development.
+Every contribution, no matter how small, makes a real difference.
+
+| Platform | Link |
+|----------|------|
+| GitHub Sponsors | [❤️ Sponsor](https://github.com/sponsors/IldooKim) |
+| Open Collective | [💚 Donate](https://opencollective.com/skills) |
+| Ko-fi | [☕ Buy us a coffee](https://ko-fi.com/IldooKim) |
+| Patreon | [🎨 Become a patron](https://patreon.com/IldooKim) |
+
+Thank you! 🙏 Every sponsor gets a shout-out in our monthly newsletter.
